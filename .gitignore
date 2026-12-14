@@ -1,0 +1,8 @@
+# datasets are downloaded by data.py
+data/
+# checkpoints are published as a release asset, not in git
+*.pt
+*.tmp
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

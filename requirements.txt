@@ -1,0 +1,8 @@
+# The experiments ran with PyTorch 2.8.0 (CUDA 12.9) on an NVIDIA A100.
+torch>=2.8
+torchvision>=0.23
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib

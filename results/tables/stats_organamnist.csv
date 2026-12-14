@@ -1,0 +1,13 @@
+Metric,Comparison,Δ,95% CI,p (Holm),Significant
+Macro-F1,CBAM − CoordAtt,+0.004,"[+0.001, +0.008]",0.065,
+Macro-F1,CBAM − SimAM,+0.001,"[-0.001, +0.004]",0.236,
+Macro-F1,CBAM − FcaNet,+0.011,"[+0.008, +0.014]",0.003,yes
+Macro-F1,CoordAtt − SimAM,-0.003,"[-0.006, +0.000]",0.181,
+Macro-F1,CoordAtt − FcaNet,+0.007,"[+0.004, +0.010]",0.003,yes
+Macro-F1,SimAM − FcaNet,+0.010,"[+0.007, +0.012]",0.003,yes
+Bal. acc,CBAM − CoordAtt,+0.005,"[+0.002, +0.009]",0.006,yes
+Bal. acc,CBAM − SimAM,+0.002,"[-0.000, +0.005]",0.121,
+Bal. acc,CBAM − FcaNet,+0.012,"[+0.009, +0.015]",0.003,yes
+Bal. acc,CoordAtt − SimAM,-0.003,"[-0.007, +0.000]",0.121,
+Bal. acc,CoordAtt − FcaNet,+0.006,"[+0.003, +0.009]",0.006,yes
+Bal. acc,SimAM − FcaNet,+0.009,"[+0.007, +0.012]",0.003,yes

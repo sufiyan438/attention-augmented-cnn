@@ -1,0 +1,19 @@
+Metric,Comparison,Δ,95% CI,p (Holm),Significant
+Macro-F1,CBAM − CoordAtt,-0.007,"[-0.041, +0.026]",1.000,
+Macro-F1,CBAM − SimAM,-0.024,"[-0.063, +0.011]",1.000,
+Macro-F1,CBAM − FcaNet,-0.001,"[-0.045, +0.040]",1.000,
+Macro-F1,CoordAtt − SimAM,-0.017,"[-0.047, +0.014]",1.000,
+Macro-F1,CoordAtt − FcaNet,+0.006,"[-0.032, +0.043]",1.000,
+Macro-F1,SimAM − FcaNet,+0.023,"[-0.012, +0.058]",1.000,
+Bal. acc,CBAM − CoordAtt,-0.025,"[-0.058, +0.008]",0.490,
+Bal. acc,CBAM − SimAM,-0.040,"[-0.078, -0.004]",0.183,
+Bal. acc,CBAM − FcaNet,-0.004,"[-0.050, +0.038]",0.959,
+Bal. acc,CoordAtt − SimAM,-0.015,"[-0.047, +0.018]",0.959,
+Bal. acc,CoordAtt − FcaNet,+0.021,"[-0.024, +0.064]",0.959,
+Bal. acc,SimAM − FcaNet,+0.036,"[-0.000, +0.072]",0.273,
+AUC,CBAM − CoordAtt,-0.010,"[-0.022, +0.000]",0.184,
+AUC,CBAM − SimAM,-0.019,"[-0.030, -0.009]",0.009,yes
+AUC,CBAM − FcaNet,-0.007,"[-0.019, +0.004]",0.405,
+AUC,CoordAtt − SimAM,-0.009,"[-0.015, -0.003]",0.030,yes
+AUC,CoordAtt − FcaNet,+0.003,"[-0.005, +0.011]",0.427,
+AUC,SimAM − FcaNet,+0.012,"[+0.005, +0.019]",0.009,yes
