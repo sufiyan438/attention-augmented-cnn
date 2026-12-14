@@ -2,9 +2,7 @@
 
 Code, evaluation scripts and per-run results for the paper:
 
-> S. S. Belgaumwala, A. Pandey and Ranvijay. *Improving a Lightweight Attention-Augmented CNN for Medical Image Classification: A Controlled Comparison of CBAM, Coordinate Attention, SimAM and FcaNet.* Ninth International Conference on Futuristic Trends in Networks and Computing Technologies (FTNCT09), 2026. [Status / DOI to be added]
-
-This work was carried out as part of the first author's MTech thesis in the Department of Computer Science and Engineering, Motilal Nehru National Institute of Technology Allahabad, under the supervision of Dr. Ranvijay.
+> Sufiyan, Akshay Pandey and Dr. Ranvijay. *Improving a Lightweight Attention-Augmented CNN for Medical Image Classification: A Controlled Comparison of CBAM, Coordinate Attention, SimAM and FcaNet.* Ninth International Conference on Futuristic Trends in Networks and Computing Technologies (FTNCT09), 2026. [Status / DOI to be added]
 
 ## What this repository does
 
@@ -165,21 +163,5 @@ Attention settings:
 
 With identical weights, our backbone gives the same outputs as the original MedNet implementation, both with and without CBAM.
 
-## Citation
-
-```bibtex
-@inproceedings{belgaumwala2026attention,
-  title     = {Improving a Lightweight Attention-Augmented CNN for Medical Image Classification:
-               A Controlled Comparison of CBAM, Coordinate Attention, SimAM and FcaNet},
-  author    = {Belgaumwala, Sufiyan Shakil and Pandey, Akshay and Ranvijay},
-  booktitle = {Ninth International Conference on Futuristic Trends in Networks and Computing Technologies (FTNCT09)},
-  year      = {2026},
-  note      = {Under review}
-}
-```
-
-Please also cite MedNet (Ferdous et al., *Scientific Reports* 15:41936, 2025), the datasets and the original attention-module papers.
-
-## Licence
-
-MIT. See `LICENSE`.
+## NOTE
+This work was carried out in the Department of Computer Science and Engineering, Motilal Nehru National Institute of Technology Allahabad.
